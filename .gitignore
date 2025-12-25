@@ -6,3 +6,4 @@ __pycache__/
 .vscode/settings.json
 modules/__pycache__/
 search_full_data/
+dataset/egrul/list_ogrn.csv
